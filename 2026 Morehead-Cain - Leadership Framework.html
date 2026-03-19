@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leading in 2050 — A Unified Leadership Framework</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #141810;
+    --ink-mid: #3a4030;
+    --ink-light: #7a8470;
+    --ink-faint: #c0c8b4;
+    --paper: #f7f8f4;
+    --paper-warm: #eff0e8;
+    --paper-rule: #dde0d4;
+
+    /* Scenario colors */
+    --ai: #2a4878;
+    --ai-light: #e4eaf8;
+    --ai-mid: #3a5c94;
+    --longevity: #4a2868;
+    --longevity-light: #f0eaf8;
+    --longevity-mid: #5e3880;
+    --superstate: #1e5040;
+    --superstate-light: #e0f0e8;
+    --superstate-mid: #2a6850;
+
+    /* Archetype colors */
+    --purple: #2e3a6e;
+    --purple-light: #e8eaf8;
+    --teal: #1e5248;
+    --teal-light: #e0f0ec;
+    --coral: #6e3020;
+    --coral-light: #f4ece8;
+
+    --col-w: 780px;
+  }
+
+  html { font-size: 16px; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.75;
+  }
+  .page {
+    max-width: var(--col-w);
+    margin: 0 auto;
+    padding: 80px 40px 120px;
+  }
+  .rule { border: none; border-top: 1px solid var(--paper-rule); margin: 56px 0; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 64px 0; }
+
+  /* ── Part dividers ── */
+  .part-divider {
+    background: var(--ink);
+    padding: 28px 32px;
+    margin: 64px 0 48px;
+  }
+  .part-divider-num {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 6px;
+  }
+  .part-divider-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 400;
+    color: var(--paper);
+    line-height: 1.2;
+  }
+  .part-divider-sub {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: rgba(247,248,244,0.6);
+    margin-top: 6px;
+  }
+
+  /* ── Typography ── */
+  .section-label {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 8px;
+  }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 20px;
+  }
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 12px;
+    margin-top: 36px;
+  }
+  p { margin-bottom: 20px; font-size: 15px; color: var(--ink-mid); }
+  p:last-child { margin-bottom: 0; }
+  .intro-pull {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    line-height: 1.55;
+    color: var(--ink);
+    margin-bottom: 28px;
+    font-style: italic;
+  }
+
+  /* ── Cover ── */
+  .cover {
+    padding: 80px 0 64px;
+    border-bottom: 2px solid var(--ink);
+    margin-bottom: 56px;
+  }
+  .cover-label {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 24px;
+  }
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 54px;
+    font-weight: 400;
+    line-height: 1.08;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  .cover-sub {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 21px;
+    color: var(--ink-mid);
+    margin-bottom: 40px;
+  }
+  .cover-intro {
+    font-size: 14.5px;
+    color: var(--ink-mid);
+    line-height: 1.7;
+    max-width: 560px;
+    margin-bottom: 36px;
+  }
+
+  /* Scenario pills on cover */
+  .cover-scenarios {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2px;
+  }
+  .cover-scenario-pill {
+    padding: 14px 18px;
+  }
+  .csp-ai         { background: var(--ai-light);         border-top: 3px solid var(--ai); }
+  .csp-longevity  { background: var(--longevity-light);  border-top: 3px solid var(--longevity); }
+  .csp-superstate { background: var(--superstate-light); border-top: 3px solid var(--superstate); }
+  .csp-label {
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .csp-ai .csp-label         { color: var(--ai); }
+  .csp-longevity .csp-label  { color: var(--longevity); }
+  .csp-superstate .csp-label { color: var(--superstate); }
+  .csp-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    color: var(--ink);
+    line-height: 1.3;
+    margin-bottom: 5px;
+  }
+  .csp-desc { font-size: 12px; color: var(--ink-mid); line-height: 1.5; }
+
+  /* ── Framework overview ── */
+  .framework-grid { display: grid; gap: 2px; margin: 28px 0; }
+  .fw-row { display: grid; grid-template-columns: 160px 1fr; gap: 2px; }
+  .fw-label {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 14px 16px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+  }
+  .fw-content {
+    background: var(--paper-warm);
+    padding: 14px 18px;
+    font-size: 13.5px;
+    color: var(--ink-mid);
+    line-height: 1.6;
+  }
+  .fw-content strong { font-weight: 500; color: var(--ink); }
+
+  /* ── Universal Core ── */
+  .core-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin: 24px 0; }
+  .core-card {
+    background: var(--paper-warm);
+    padding: 20px 22px;
+    border-left: 3px solid var(--ink-faint);
+  }
+  .core-card-name {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .core-card p { font-size: 13px; line-height: 1.65; color: var(--ink-mid); margin-bottom: 0; }
+
+  /* ── Scenario sections ── */
+  .scenario-header {
+    display: grid;
+    grid-template-columns: 4px 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--paper-rule);
+    align-items: start;
+  }
+  .scenario-stripe-ai         { background: var(--ai); }
+  .scenario-stripe-longevity  { background: var(--longevity); }
+  .scenario-stripe-superstate { background: var(--superstate); }
+  .scenario-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 2px;
+    margin-bottom: 8px;
+  }
+  .stag-ai         { background: var(--ai-light);         color: var(--ai); }
+  .stag-longevity  { background: var(--longevity-light);  color: var(--longevity); }
+  .stag-superstate { background: var(--superstate-light); color: var(--superstate); }
+  .scenario-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 0;
+  }
+
+  .tensions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin: 20px 0; }
+  .tension-card {
+    background: var(--paper-warm);
+    padding: 16px 18px;
+    border-top: 3px solid var(--ink-faint);
+  }
+  .tension-name {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 6px;
+  }
+  .tension-card p { font-size: 13px; line-height: 1.6; color: var(--ink-mid); margin-bottom: 0; }
+
+  /* Bloc cards for superstate */
+  .bloc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin: 20px 0; }
+  .bloc-card { padding: 20px 22px; }
+  .bloc-atlantic  { background: var(--ai-light);         border-top: 3px solid var(--ai); }
+  .bloc-meridian  { background: #f8ece4;                 border-top: 3px solid #7a3818; }
+  .bloc-card-label { font-size: 10px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 4px; }
+  .bloc-atlantic .bloc-card-label  { color: var(--ai); }
+  .bloc-meridian .bloc-card-label  { color: #7a3818; }
+  .bloc-card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .bloc-card p { font-size: 13px; line-height: 1.6; color: var(--ink-mid); margin-bottom: 8px; }
+  .bloc-card p:last-child { margin-bottom: 0; }
+  .nonaligned-strip {
+    background: #e8f0e0;
+    border-left: 3px solid #3a5828;
+    padding: 14px 18px;
+    margin: 2px 0 20px;
+    font-size: 13px;
+    color: var(--ink-mid);
+    line-height: 1.6;
+  }
+  .nonaligned-strip strong { font-weight: 500; color: var(--ink); }
+
+  /* ── Archetype profiles ── */
+  .archetype { margin: 48px 0; }
+  .archetype-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--paper-rule);
+  }
+  .archetype-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1;
+    font-style: italic;
+  }
+  .archetype-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.1;
+  }
+  .archetype-tag {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 2px;
+    margin-bottom: 14px;
+    font-weight: 500;
+  }
+  .tag-purple { background: var(--purple-light); color: var(--purple); }
+  .tag-teal   { background: var(--teal-light);   color: var(--teal); }
+  .tag-coral  { background: var(--coral-light);  color: var(--coral); }
+
+  .a-purple .archetype-name   { color: var(--purple); }
+  .a-purple .archetype-number { color: #c4c8e8; }
+  .a-teal .archetype-name     { color: var(--teal); }
+  .a-teal .archetype-number   { color: #b4d4cc; }
+  .a-coral .archetype-name    { color: var(--coral); }
+  .a-coral .archetype-number  { color: #e0c0b4; }
+
+  /* Core gift block */
+  .core-gift {
+    background: var(--paper-warm);
+    border-left: 3px solid var(--ink-faint);
+    padding: 18px 20px;
+    margin: 0 0 24px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+  .a-purple .core-gift { border-left-color: var(--purple); }
+  .a-teal   .core-gift { border-left-color: var(--teal); }
+  .a-coral  .core-gift { border-left-color: var(--coral); }
+
+  /* Cross-scenario comparison table */
+  .comparison-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin: 32px 0 10px;
+  }
+  .comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-family: 'DM Sans', sans-serif;
+    margin-bottom: 32px;
+  }
+  .comp-table colgroup col:first-child { width: 110px; }
+  .comp-table thead th {
+    padding: 10px 14px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  .comp-table thead th.th-row  { background: var(--ink); color: var(--paper); text-align: left; }
+  .comp-table thead th.th-ai   { background: var(--ai);         color: var(--ai-light); }
+  .comp-table thead th.th-lon  { background: var(--longevity);  color: var(--longevity-light); }
+  .comp-table thead th.th-sup  { background: var(--superstate); color: var(--superstate-light); }
+  .comp-table tbody td {
+    padding: 14px 16px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ink-mid);
+    vertical-align: top;
+    border: 1px solid var(--paper-rule);
+  }
+  .comp-table tbody td.td-row {
+    background: var(--paper-warm);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    vertical-align: middle;
+  }
+  .comp-table tbody td.td-ai   { background: #f4f6fc; }
+  .comp-table tbody td.td-lon  { background: #f6f2fc; }
+  .comp-table tbody td.td-sup  { background: #f2f8f4; }
+  .comp-cell-title {
+    font-weight: 500;
+    font-size: 12px;
+    color: var(--ink);
+    margin-bottom: 5px;
+    line-height: 1.3;
+  }
+
+  /* Capacities */
+  .capacity {
+    border-left: 2px solid var(--paper-rule);
+    padding: 0 0 0 18px;
+    margin: 18px 0;
+  }
+  .capacity-name { font-weight: 500; font-size: 14.5px; color: var(--ink); margin-bottom: 5px; }
+  .capacity p { font-size: 14px; margin-bottom: 0; }
+  .a-purple .capacity { border-left-color: var(--purple); }
+  .a-teal   .capacity { border-left-color: var(--teal); }
+  .a-coral  .capacity { border-left-color: var(--coral); }
+
+  /* Identity block */
+  .identity-block {
+    background: var(--paper-warm);
+    border-top: 1px solid var(--ink-faint);
+    padding: 18px 20px;
+    margin-top: 24px;
+  }
+  .identity-block-label {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  .identity-block p { font-size: 13.5px; margin-bottom: 0; }
+
+  /* Interdependence */
+  .interdependence {
+    background: var(--ink);
+    padding: 28px 32px;
+    margin: 48px 0;
+  }
+  .interdependence-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 400;
+    color: var(--paper);
+    margin-bottom: 12px;
+  }
+  .interdependence p {
+    color: rgba(247,248,244,0.80);
+    font-size: 14.5px;
+    margin-bottom: 12px;
+  }
+  .interdependence p:last-child { margin-bottom: 0; }
+
+  /* Cross-scenario synthesis note */
+  .synthesis-note {
+    border: 1px solid var(--paper-rule);
+    border-left: 3px solid var(--ink-faint);
+    padding: 20px 24px;
+    margin: 24px 0;
+    background: var(--paper);
+  }
+  .synthesis-note-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 8px;
+  }
+  .synthesis-note p { font-size: 14px; color: var(--ink-mid); margin-bottom: 0; }
+
+  /* ── Journey stages ── */
+  .journey-stage {
+    margin: 0 0 2px 0;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 2px;
+  }
+  .stage-label {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+  }
+  .stage-label-num {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 28px;
+    line-height: 1;
+    color: var(--ink-faint);
+  }
+  .stage-label-name {
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+  .stage-body { background: var(--paper-warm); padding: 20px 24px; }
+  .stage-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .stage-desc {
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--ink-mid);
+    margin-bottom: 14px;
+  }
+  .stage-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; }
+  .stage-col { padding: 12px 14px; background: var(--paper); }
+  .stage-col-label {
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .stage-col ul { list-style: none; padding: 0; margin: 0; }
+  .stage-col ul li {
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--ink-mid);
+    padding: 3px 0 3px 12px;
+    border-top: 1px solid var(--paper-rule);
+    position: relative;
+  }
+  .stage-col ul li:first-child { border-top: none; padding-top: 0; }
+  .stage-col ul li::before {
+    content: '–';
+    position: absolute;
+    left: 0;
+    color: var(--ink-faint);
+    font-size: 10px;
+  }
+
+  .sensemaking-note {
+    background: var(--ink);
+    padding: 22px 26px;
+    margin: 2px 0 2px;
+  }
+  .sensemaking-note-title {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 8px;
+  }
+  .sensemaking-note p {
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: rgba(247,248,244,0.80);
+    margin-bottom: 0;
+  }
+
+  /* Scenario-specific demand in dev section */
+  .dev-scenario-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; margin-top: 32px; }
+  .dev-scenario-col { padding: 20px 20px; }
+  .dev-sc-ai         { background: var(--ai-light);         border-top: 3px solid var(--ai); }
+  .dev-sc-longevity  { background: var(--longevity-light);  border-top: 3px solid var(--longevity); }
+  .dev-sc-superstate { background: var(--superstate-light); border-top: 3px solid var(--superstate); }
+  .dev-sc-label { font-size: 10px; font-weight: 500; letter-spacing: 0.13em; text-transform: uppercase; margin-bottom: 6px; }
+  .dev-sc-ai .dev-sc-label         { color: var(--ai); }
+  .dev-sc-longevity .dev-sc-label  { color: var(--longevity); }
+  .dev-sc-superstate .dev-sc-label { color: var(--superstate); }
+  .dev-sc-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .dev-scenario-col p { font-size: 12.5px; line-height: 1.6; color: var(--ink-mid); margin-bottom: 10px; }
+  .dev-scenario-col p:last-child { margin-bottom: 0; }
+
+  /* Footer */
+  .doc-footer {
+    margin-top: 80px;
+    padding-top: 24px;
+    border-top: 1px solid var(--paper-rule);
+    font-size: 12px;
+    color: var(--ink-light);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ═══════════════════════════════════════════════
+       COVER
+  ════════════════════════════════════════════════ -->
+  <div class="cover">
+    <p class="cover-label">Leadership Development Framework</p>
+    <h1 class="cover-title">Leading<br>in 2050</h1>
+    <p class="cover-sub">A unified framework for preparing leaders<br>across three futures</p>
+    <p class="cover-intro">Higher education has always prepared leaders for the world as it is. The argument of this framework is that this is no longer sufficient. The world of 2050 is not a continuation of the present — it is a genuinely different place, shaped by forces already in motion whose implications most institutions have not yet reckoned with. This document is an attempt to reckon with them: to describe what leadership in several plausible 2050s will require, and to design backward from that description to ask what a serious, ambitious institution would do now to prepare people for it.</p>
+    <div class="cover-scenarios">
+      <div class="cover-scenario-pill csp-ai">
+        <div class="csp-label">Scenario One</div>
+        <div class="csp-title">AI Abundance &amp; Mass Unemployment</div>
+        <div class="csp-desc">Automation drives productivity and displaces work; the social contract fractures along economic lines</div>
+      </div>
+      <div class="cover-scenario-pill csp-longevity">
+        <div class="csp-label">Scenario Two</div>
+        <div class="csp-title">The Long Century</div>
+        <div class="csp-desc">Life expectancy approaches 100 years; power concentrates among the long-lived and institutions calcify</div>
+      </div>
+      <div class="cover-scenario-pill csp-superstate">
+        <div class="csp-label">Scenario Three</div>
+        <div class="csp-title">The Superstate Era</div>
+        <div class="csp-desc">Two superstate formations reshape global order; legitimacy and civilizational difference define the leadership terrain</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════
+       PART I — THE FRAMEWORK
+  ════════════════════════════════════════════════ -->
+  <div class="part-divider">
+    <div class="part-divider-num">Part I</div>
+    <div class="part-divider-title">The Framework</div>
+    <div class="part-divider-sub">Philosophy, components, and the timeless foundation</div>
+  </div>
+
+  <div class="section-label">Introduction</div>
+  <h2>What this framework is, what it argues, and how to use it</h2>
+
+  <p class="intro-pull">There is no single model of leadership. There are guardrails — and within them, a wide range of expressions. This framework is an attempt to describe both.</p>
+
+  <h3>The problem this framework addresses</h3>
+
+  <p>The institutions currently responsible for preparing leaders — secondary schools, universities, fellowship programs, professional organizations — were designed for a world that is changing faster than they are. Most leadership development, even at its best, prepares people for the world as it currently exists: its institutions, its professional norms, its implicit assumptions about what challenges a leader will face and what capacities will be valued. This is not negligence. It is the natural result of organizations that must deliver results in the present while designing for a future they cannot fully see.</p>
+
+  <p>The problem is that the gap between the world these institutions were designed for and the world their graduates will actually inhabit is widening — and in some cases becoming discontinuous. The challenges that will define leadership in 2050 are not simply harder versions of today's challenges. Several of them are structurally different: they arise from disruptions that alter the basic conditions of social and political life, not just the difficulty of operating within familiar conditions. A leader prepared only for the world as it is today will be poorly equipped for a world in which work has been displaced by automation at scale, or in which human lifespans have doubled, or in which the nation-state is no longer the primary unit of political organization. These are not edge cases. They are trajectories already in motion.</p>
+
+  <p>This framework is designed to close that gap — not by predicting the future, but by preparing leaders to thrive across a range of plausible futures, whatever form they take.</p>
+
+  <h3>The design logic: what holds constant and what varies</h3>
+
+  <p>The central design choice in this framework is the distinction between what is constant and what is variable across different possible futures. This distinction matters because it determines where institutions should invest: in building the capacities that will be valuable regardless of how the future unfolds, and in calibrating those capacities to the specific demands of the world students will actually inhabit.</p>
+
+  <p>What holds constant are the foundational capacities for human leadership: moral reasoning, trust-building, adaptive judgment, civic imagination, purpose and meaning-making, and relational presence. These are not modern inventions. They show up in every serious tradition of leadership across cultures and centuries. They are not made obsolete by technology, by longevity, or by the reorganization of political order — they are made more consequential by each of these disruptions, and tested in new and specific ways by each. They form the floor on which everything else is built.</p>
+
+  <p>What varies are two things: the specific futures that leaders will navigate, and the specific demands those futures make on the constant capacities. A world of AI-driven mass unemployment makes particular demands on the capacity for moral reasoning — about what human contribution is worth, about the obligations of abundance — that a world of radical life extension does not make in the same way. A world of two competing superstates makes particular demands on trust-building across civilizational difference that neither of the other scenarios poses so acutely. Understanding these variations is not just intellectually interesting. It is practically essential for designing the experiences that will produce leaders who are genuinely prepared rather than generically competent.</p>
+
+  <p>This framework holds the constant and the variable in productive tension. It is not a fixed curriculum or a predetermined program. It is a way of thinking about leadership preparation that can be adapted as scenarios evolve, as new futures become more or less plausible, and as institutions develop the courage and capacity to design for genuine development rather than credentialing.</p>
+
+  <h3>The three archetypes and why they matter</h3>
+
+  <p>One of the framework's core commitments is that there is no single model of leadership. Different people are constituted differently — drawn to different modes of engagement, gifted in different ways, challenged by different failure modes. A framework that imagines leadership as a single profile, however sophisticated, will either produce a narrow range of leaders or fail to develop the distinct gifts of people who don't fit the profile.</p>
+
+  <p>This framework identifies three archetypes — the Visionary Nonconformist, the Consensus Builder, and the Subject Matter Expert — not as personality types or career tracks, but as distinct expressions of the leadership function. Each has a core gift: the visionary's capacity to hold a picture of a different world when the existing one is failing; the consensus builder's capacity to hold people in genuine relationship across difference; the expert's capacity to bring depth of understanding to bear on problems that resist easy resolution. None of these gifts is more important than the others. All three are necessary. The question for any institution is how to develop them — simultaneously, in the same cohort — so that students grow into the particular leader they are becoming, rather than into a generic approximation of leadership in general.</p>
+
+  <p>The archetypes become especially illuminating when read across the three scenarios. The same archetype faces genuinely different challenges — different opportunities, different risks, different identity questions — depending on which future they inhabit. Holding all three scenarios together reveals something that reading any one scenario alone cannot: the through-line in each archetype, and the ways in which context fundamentally reshapes what that archetype requires. This cross-scenario view is one of the most practically useful things the framework offers to faculty, program designers, and mentors trying to support specific students on specific developmental paths.</p>
+
+  <h3>The developmental model and what it demands of institutions</h3>
+
+  <p>The fifth component of the framework — the developmental model — is where the intellectual architecture becomes a practical challenge to every institution involved in preparing leaders. It describes a six-stage journey from late high school through early career, and it makes an argument that is more demanding than any specific program design: that genuine leadership development requires a connected sequence of experiences, relationships, and reflective practices, sustained over a decade or more, with intentional design at every stage.</p>
+
+  <p>This is a provocation as much as a model. Most secondary schools are organized around academic preparation rather than formation. Most universities treat experiential learning as a complement to courses rather than as a core developmental mechanism. Most early career programs are designed around organizational productivity rather than individual development. The framework argues that all of this needs to change — not incrementally, but in ways that require institutions to ask genuinely hard questions about what they are for and what they are willing to redesign.</p>
+
+  <p>The developmental model insists on several things that are currently rare: genuine mentorship sustained over years rather than semesters; structured gap experiences designed for developmental challenge rather than resume value; sensemaking practices built into every stage rather than bolted on at the end; and early career investment that extends the institution's developmental work beyond graduation. These are not impossible. They are the practices of the institutions that consistently produce the leaders this century requires. The question is whether institutions at scale are willing to do the difficult work of building them.</p>
+
+  <h3>How to read this document</h3>
+
+  <p>The document is organized in four parts. <strong>Part I</strong> establishes the constant elements: the core philosophy, the five framework components, and the Universal Core — the six foundational leadership capacities that hold across all three scenarios. <strong>Part II</strong> develops the three scenarios, describing each future in enough depth to make its specific leadership demands legible. <strong>Part III</strong> profiles the three archetypes, first individually and then through cross-scenario comparison tables that map each archetype's core theme, opportunity, risk, distinctive capacity, and identity challenge across all three futures. <strong>Part IV</strong> presents the six-stage developmental model, followed by a scenario-specific demands section that shows how the same architecture applies differently in each future.</p>
+
+  <p>The document can be read straight through, or it can be entered at any point. A reader primarily interested in curriculum design might begin with Part I and jump to Part IV. A reader trying to understand a specific student or emerging leader might start with the archetype profile that resonates most in Part III, then work outward. A reader evaluating institutional readiness might read Part IV first and work backward to understand the capacities and scenarios that justify the model's design. The framework is meant to be generative — a tool for thinking — not prescriptive. The point is not to implement it wholesale, but to use it as a lens for asking better questions about what genuine leadership preparation requires.</p>
+
+  <hr class="rule">
+
+  <div class="section-label">The Framework — Component Overview</div>
+  <h2>Five interconnected components</h2>
+  <p>The framework is organized around five components that work in concert. Components 1 through 4 describe what leaders need to be and know; Component 5 describes how institutions develop those capacities over time. The deeper design insight is the balance between the constant and the variable: the components that hold across all scenarios versus those that must be calibrated to the specific future in view.</p>
+
+  <div class="framework-grid">
+    <div class="fw-row">
+      <div class="fw-label">C1 — Universal Core</div>
+      <div class="fw-content"><strong>The baseline.</strong> Habits, mindsets, skills, and knowledge required to thrive regardless of disruption. The timeless competencies that have persisted since Socrates — moral reasoning, trust, judgment, civic participation, purpose. Developed fully below; held constant across all three scenarios.</div>
+    </div>
+    <div class="fw-row">
+      <div class="fw-label">C2 — Plausible Futures</div>
+      <div class="fw-content"><strong>The variables.</strong> Distinct future states for 2050. This framework examines three: AI-driven abundance and mass unemployment; radical life extension to 100 years; and a new global order organized around two superstate formations.</div>
+    </div>
+    <div class="fw-row">
+      <div class="fw-label">C3 — Archetypes</div>
+      <div class="fw-content"><strong>Diverse expressions.</strong> Leadership takes many forms. Three archetypes are examined: the Visionary Nonconformist, the Consensus Builder, and the Subject Matter Expert. Their core gifts are constant; what each scenario demands of them differs significantly.</div>
+    </div>
+    <div class="fw-row">
+      <div class="fw-label">C4 — Scenario Mapping</div>
+      <div class="fw-content"><strong>Archetype × future.</strong> What each archetype must develop to lead in each specific scenario — where each is gifted, where each is at risk, what each scenario uniquely demands. This is where the three scenarios diverge most sharply.</div>
+    </div>
+    <div class="fw-row">
+      <div class="fw-label">C5 — Development</div>
+      <div class="fw-content"><strong>The application.</strong> A shared developmental architecture — six stages from late high school through early career, including a designed gap experience — with scenario-specific demands layered in. The model is constant; what each scenario asks of each stage differs.</div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="section-label">Component 1 — Universal Core</div>
+  <h2>The timeless foundation</h2>
+  <p>Component 1 is the floor on which everything else rests. These six capacities persist across every disruption, every scenario, every historical era. They are not made obsolete by any of the three futures examined here — they are made more consequential by each, and tested in distinct ways by each. Each capacity is described below in its general form, then mapped to the specific way each of the three scenarios stress-tests it.</p>
+
+  <div class="core-grid">
+    <div class="core-card">
+      <div class="core-card-name">Moral Reasoning</div>
+      <p>The capacity to think clearly about what is right when competing values, uncertain information, and real consequences collide. Not the application of a fixed code, but the practiced ability to reason through ethical complexity — to identify what matters, hold multiple perspectives, and act with integrity when there is no clean answer. Each scenario poses this capacity a different test: in the AI scenario, who decides which objectives automation optimizes for; in the longevity scenario, who gets access to enhancement; in the superstate era, how to reason morally across civilizational difference.</p>
+    </div>
+    <div class="core-card">
+      <div class="core-card-name">Trust-Building</div>
+      <p>The ability to establish, sustain, and repair trust across differences of interest, identity, and belief. Trust is the precondition for collective action — without it, even the best ideas fail to move people. It is earned through consistency, genuine attention, transparency about uncertainty, and accountability when things go wrong. The longevity scenario stretches this across a 60-year generational span; the superstate scenario stretches it across civilizational difference; the AI scenario makes it more scarce as automated content floods the information environment.</p>
+    </div>
+    <div class="core-card">
+      <div class="core-card-name">Adaptive Judgment</div>
+      <p>The ability to make consequential decisions under uncertainty, with incomplete information and real stakes. Judgment is distinct from analysis: it incorporates pattern recognition, contextual intuition, and a feel for what data cannot fully capture. In the AI scenario, judgment is what AI cannot replicate. In the longevity scenario, it must operate across very long consequence chains. In the superstate era, it must navigate an information environment deliberately fractured by competing powers.</p>
+    </div>
+    <div class="core-card">
+      <div class="core-card-name">Civic Imagination</div>
+      <p>A genuine investment in the health of the communities, institutions, and systems that make common life possible — and the capacity to act on that investment across lines of difference. In the AI scenario, civic imagination must stretch to hold communities whose economic foundations have dissolved. In the longevity scenario, it must hold the interests of people who will live the second halves of their lives in conditions being shaped today. In the superstate era, it must hold simultaneously the local, national, bloc, and global commons.</p>
+    </div>
+    <div class="core-card">
+      <div class="core-card-name">Purpose and Meaning-Making</div>
+      <p>The inner capacity to connect one's work and choices to something larger — to find coherent meaning in difficulty, to remain motivated through failure, and to help others do the same. In the AI scenario, work itself can no longer be assumed to be the primary source of meaning. In the longevity scenario, purpose must be adaptable across a 100-year arc. In the superstate era, it must survive in the absence of the shared narratives that have historically organized political meaning.</p>
+    </div>
+    <div class="core-card">
+      <div class="core-card-name">Relational Presence</div>
+      <p>The ability to be genuinely attentive to other people — to listen with real curiosity, to see individuals rather than categories, and to communicate in ways that land. Presence cannot be faked for long; it creates the conditions for honesty, creativity, and loyalty. In the AI scenario it becomes more valuable as automated content proliferates. In the longevity scenario it must bridge a 60-year experiential gap. In the superstate era it must cross civilizational difference with genuine rather than performed understanding.</p>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════
+       PART II — THE THREE SCENARIOS
+  ════════════════════════════════════════════════ -->
+  <div class="part-divider">
+    <div class="part-divider-num">Part II</div>
+    <div class="part-divider-title">The Three Scenarios</div>
+    <div class="part-divider-sub">What each future world looks like, and the fault lines it opens</div>
+  </div>
+
+  <p>Each scenario is a distinct future, organized around a different kind of disruption. The AI scenario fractures society along <em>economic</em> lines — the relationship between work, identity, and distribution. The longevity scenario fractures it along <em>temporal</em> lines — the relationship between power, accumulation, and time. The superstate scenario fractures it along <em>sovereignty</em> lines — the relationship between legitimacy, community, and political authority. These are not interchangeable; each opens a different set of leadership challenges and demands a different set of capacities.</p>
+
+  <hr class="rule">
+
+  <!-- SCENARIO 1: AI -->
+  <div class="scenario-header">
+    <div class="scenario-stripe-ai"></div>
+    <div>
+      <div class="scenario-tag stag-ai">Scenario One</div>
+      <div class="scenario-title">AI Abundance &amp; Mass Unemployment</div>
+    </div>
+  </div>
+
+  <p>By 2050, AI and automation have dramatically increased productivity, generating greater material abundance while displacing the majority of traditional employment. The social contract organized around wage labor has collapsed. The central tensions: How is abundance distributed, and by whom? What replaces work as the primary source of identity, structure, and dignity? What institutions govern AI systems that increasingly make consequential decisions affecting human lives?</p>
+
+  <div class="tensions-grid">
+    <div class="tension-card">
+      <div class="tension-name">Economic fracture</div>
+      <p>Productivity gains are real but unevenly held. The collapse of wage labor removes the primary mechanism through which most people claimed a share of the economy they contributed to. New mechanisms of distribution are politically contested and institutionally immature.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">Identity without work</div>
+      <p>Work has organized not just income but time, social relationships, status, and meaning for generations. Its displacement doesn't just create an economic problem — it creates an identity crisis at scale, with no inherited template for what replaces it.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">Governance of AI systems</div>
+      <p>The systems making consequential decisions about employment, credit, care, and resource allocation are not democratically accountable in any traditional sense. Who governs them, and by what authority, is the central institutional question of the era.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">The meaning of human contribution</div>
+      <p>When machines can do most of what people once did for pay, the question of what human contribution means — what it is worth, how it should be recognized, and what obligations it creates — is genuinely open in ways it has never been before.</p>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- SCENARIO 2: LONGEVITY -->
+  <div class="scenario-header">
+    <div class="scenario-stripe-longevity"></div>
+    <div>
+      <div class="scenario-tag stag-longevity">Scenario Two</div>
+      <div class="scenario-title">The Long Century</div>
+    </div>
+  </div>
+
+  <p>By 2050, advances in medicine, cellular repair, and genetic intervention have extended average life expectancy to 100 years. People in their eighties are functionally middle-aged. The prospect of living to 125–150 is no longer science fiction. The institutions, social contracts, and moral frameworks designed for 80-year lives are straining under this transformation. Life extension has not been distributed equally — early access has tracked wealth and geography with near-perfect fidelity.</p>
+
+  <div class="tensions-grid">
+    <div class="tension-card">
+      <div class="tension-name">Temporal power concentration</div>
+      <p>When people live well into their nineties and beyond, power accumulates over time in ways democratic systems were not designed to handle. Long-lived leaders stay in place. Long-lived donors shape institutions for decades. The young face a world where the levers of change may be held — for another 40 years — by people whose formative experiences predate the present.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">Access and enhancement inequality</div>
+      <p>The most powerful longevity interventions are expensive and unevenly available. The compounding advantages of a longer healthy life — more time to accumulate wealth, relationships, and influence — mean that inequality in access rapidly becomes inequality in almost everything else.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">Institutional sclerosis</div>
+      <p>Organizations and governments designed for generational turnover are beginning to calcify. Leadership pipelines stall. Ideas heterodox in 2010 remain heterodox in 2050 because the same people are still in charge. The question of how to design for renewal in a world of very long lives is both organizational and democratic.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">The meaning crisis of the long life</div>
+      <p>The arc from youth to achievement to legacy no longer maps onto 100-year lifespans. What is wisdom when it can be accumulated for a century? What is ambition when you have 60 working years ahead? The structures that have given human lives their shape are no longer adequate to the lives people are actually living.</p>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- SCENARIO 3: SUPERSTATE -->
+  <div class="scenario-header">
+    <div class="scenario-stripe-superstate"></div>
+    <div>
+      <div class="scenario-tag stag-superstate">Scenario Three</div>
+      <div class="scenario-title">The Superstate Era</div>
+    </div>
+  </div>
+
+  <p>By 2050, the nation-state system has not collapsed — but it has been profoundly hollowed out. Two superstate formations have emerged, organized around different principles of coherence. Between them, roughly forty non-aligned nations navigate a world in which genuine neutrality is increasingly difficult and every relationship carries a geopolitical signal. The question at the center of this transformation is not which superstate wins — it is what democratic legitimacy, civic identity, and moral leadership mean when the unit of political life has fundamentally changed.</p>
+
+  <div class="bloc-grid">
+    <div class="bloc-card bloc-atlantic">
+      <div class="bloc-card-label">Bloc One</div>
+      <div class="bloc-card-title">The Atlantic Commonwealth</div>
+      <p>Born from the deepening of the European Union and the gradual integration of North America, the Atlantic Commonwealth is organized around shared democratic norms, rule-of-law frameworks, and open-market principles. Its legitimacy is contested from within: citizens still feel primarily national, supranational institutions are distrusted, and the democratic deficit — the gap between where power lives and where accountability sits — is a permanent source of political instability.</p>
+    </div>
+    <div class="bloc-card bloc-meridian">
+      <div class="bloc-card-label">Bloc Two</div>
+      <div class="bloc-card-title">The Meridian Sphere</div>
+      <p>Not an alliance in the Atlantic sense — no shared citizenship, no common parliament. A gravitational field organized around Chinese infrastructure investment, digital platform dominance, energy supply chains, and financial instruments that have made economic independence effectively impossible for member states across Africa, Southeast Asia, and Central Asia. Members retain nominal sovereignty; on questions that touch Chinese strategic interests, the range of available choices has been quietly pre-structured.</p>
+    </div>
+  </div>
+  <div class="nonaligned-strip"><strong>The third space:</strong> Approximately forty nations — including India, Brazil, South Africa, Indonesia, and Turkey — navigate the superstate era through strategic ambiguity and bilateral deal-making. This space is not stable. Each non-aligned nation faces constant pressure to choose, and the cost of genuine neutrality rises every year.</div>
+
+  <div class="tensions-grid">
+    <div class="tension-card">
+      <div class="tension-name">Legitimacy without a demos</div>
+      <p>Democratic legitimacy has historically required a bounded community — a people who share enough to consent to being governed together. Neither superstate has this. Both face a permanent legitimacy deficit that no election or institutional reform has yet resolved.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">Fracturing of shared reality</div>
+      <p>Two information ecosystems, two scientific establishments with diverging norms, two legal orders, and — increasingly — two versions of recent history. The fracturing of shared epistemic ground is in part the product of deliberate superstate information policy.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">The loyalty problem</div>
+      <p>Leaders serve a national government, a supranational body, and an implicit civilizational project simultaneously — and these do not always point in the same direction. The question of who leaders ultimately serve is not a philosophical puzzle; it is an everyday operational challenge.</p>
+    </div>
+    <div class="tension-card">
+      <div class="tension-name">Global commons under siege</div>
+      <p>Climate, pandemic preparedness, nuclear security, and the governance of transformative technologies all require cross-bloc cooperation. But the superstate structure makes such cooperation structurally difficult: every joint commitment is read domestically as a concession to a rival order.</p>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════
+       PART III — THE ARCHETYPES
+  ════════════════════════════════════════════════ -->
+  <div class="part-divider">
+    <div class="part-divider-num">Part III</div>
+    <div class="part-divider-title">The Three Archetypes</div>
+    <div class="part-divider-sub">Core gifts, scenario demands, and the cross-scenario view</div>
+  </div>
+
+  <p>Each archetype is defined by a core gift — a distinctive way of engaging with leadership challenges that persists across contexts. What changes across the three scenarios is not the gift itself, but the terrain on which it is exercised: the specific opportunities it opens, the specific risks it creates, and the specific capacities that must be developed to deploy it well. Holding all three scenarios together reveals both the through-line in each archetype and the ways in which context fundamentally reshapes what that archetype requires.</p>
+
+  <div class="synthesis-note">
+    <div class="synthesis-note-label">Reading the cross-scenario comparisons</div>
+    <p>Each archetype profile below includes a comparison table mapping the key dimensions of that archetype across all three scenarios. These tables are the intellectual heart of the unified document — the place where reading across scenarios reveals something that no single scenario could show. Pay particular attention to the rows on opportunity, risk, and identity challenge: these are where the scenarios diverge most sharply, and where the comparison is most instructive.</p>
+  </div>
+
+  <hr class="rule">
+
+  <!-- ARCHETYPE 1: VISIONARY -->
+  <div class="archetype a-purple">
+    <div class="archetype-header">
+      <div class="archetype-number">01</div>
+      <div><div class="archetype-name">The Visionary Nonconformist</div></div>
+    </div>
+    <span class="archetype-tag tag-purple">Imagination of what doesn't yet exist</span>
+
+    <div class="core-gift">The visionary nonconformist's gift is the capacity to hold a picture of a different world when the existing one is failing — to see what institutions cannot see, to name what others are not yet willing to name, and to build a language for what could exist that is not yet present. This gift is most valuable precisely when it is most unwelcome: at moments of genuine rupture, when old frameworks have stopped working and no new ones have yet been accepted.</div>
+
+    <p>Across all three scenarios, the visionary faces a version of the same fundamental challenge: the ideas most needed are the ideas most likely to be resisted, coopted, or dismissed. What differs dramatically is the nature of that resistance — whether it comes from entrenched economic interests, from people who will live long enough to block change indefinitely, or from the gravitational pull of two competing civilizational narratives that sort every new idea into existing categories.</p>
+
+    <div class="comparison-label">Cross-scenario comparison — The Visionary Nonconformist</div>
+    <table class="comp-table">
+      <colgroup><col><col><col><col></colgroup>
+      <thead>
+        <tr>
+          <th class="th-row"></th>
+          <th class="th-ai">AI &amp; Mass Unemployment</th>
+          <th class="th-lon">The Long Century</th>
+          <th class="th-sup">The Superstate Era</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="td-row">Core theme</td>
+          <td class="td-ai"><div class="comp-cell-title">Political &amp; moral imagination</div>Reimagining the social contract when work can no longer organize collective life</td>
+          <td class="td-lon"><div class="comp-cell-title">Temporal imagination</div>Imagining new institutions and political forms for a world organized around 100-year lives</td>
+          <td class="td-sup"><div class="comp-cell-title">Civilizational independence</div>Imagining legitimate authority that transcends the two-bloc logic without being captured by either</td>
+        </tr>
+        <tr>
+          <td class="td-row">Primary opportunity</td>
+          <td class="td-ai">Naming the crisis honestly when institutions are in denial; giving communities a language for what is happening and what could be different</td>
+          <td class="td-lon">Designing new political forms — temporal democracy, succession reform — for which no existing institution has appetite but growing movements have urgent need</td>
+          <td class="td-sup">Filling the legitimacy vacuum at the center of the superstate era; imagining forms of authority that can command democratic consent at continental scale</td>
+        </tr>
+        <tr>
+          <td class="td-row">Primary risk</td>
+          <td class="td-ai">Impatience — treating urgency as license to skip the coalition-building and transition-planning that turns vision into policy</td>
+          <td class="td-lon">Permanent outsider status — being right for decades in a world where entrenched power can hold out for another 40 years, leading to bitterness or increasingly radical positions</td>
+          <td class="td-sup">Capture — every independent idea gets sorted into existing bloc narratives; gaining resources and platform by aligning with a bloc at the cost of genuine independence</td>
+        </tr>
+        <tr>
+          <td class="td-row">Distinctive capacity needed</td>
+          <td class="td-ai">Coalition tolerance: staying in genuine relationship with consensus builders and experts even when their pace and caution are frustrating</td>
+          <td class="td-lon">Patience as strategic discipline: thinking in decades, building organizations designed to outlast the current moment, without losing the moral heat that makes the vision matter</td>
+          <td class="td-sup">Translating vision across political traditions: expressing ideas in forms that resonate with people shaped by Confucian governance thought and Enlightenment liberalism alike</td>
+        </tr>
+        <tr>
+          <td class="td-row">Identity challenge</td>
+          <td class="td-ai">Shifting from prophet (being right first) to architect (being useful to people living through the transition) — and measuring success by impact rather than vindication</td>
+          <td class="td-lon">Building a sense of purpose that doesn't depend on being heard — that can sustain itself through very long periods of being right without recognition</td>
+          <td class="td-sup">Resisting the sorting pressure of a two-bloc world — building an identity rooted in an affirmative commitment to communities neither bloc fully serves, not in opposition to either</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>The through-line: what the comparison reveals</h3>
+    <p>Across all three scenarios, the visionary's deepest challenge is not the quality of their ideas — it is the relationship between their ideas and the people and processes that would have to carry them into the world. In the AI scenario, that relationship is strained by impatience. In the longevity scenario, by the sheer duration of the resistance. In the superstate era, by the structural pressure to align. What the comparison reveals is that the visionary's gift is always potentially self-undermining: the independence that makes the vision worth having is the same quality that makes it hard to translate into collective action. The developmental task, across all three scenarios, is learning to protect the independence without surrendering the coalition.</p>
+
+    <div class="identity-block">
+      <div class="identity-block-label">Shared identity challenge across scenarios</div>
+      <p>The visionary's self-concept is organized around seeing what others cannot see and being right before others were. This is a genuine gift — and a genuine liability. In all three scenarios, the question is the same: can the visionary find a way to be useful to the people living through the disruption, rather than primarily interested in being recognized for having anticipated it? The shift from prophet to architect is not just strategic. It is a fundamental reorientation of identity.</p>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- ARCHETYPE 2: CONSENSUS BUILDER -->
+  <div class="archetype a-teal">
+    <div class="archetype-header">
+      <div class="archetype-number">02</div>
+      <div><div class="archetype-name">The Consensus Builder</div></div>
+    </div>
+    <span class="archetype-tag tag-teal">Holding people in relationship across difference</span>
+
+    <div class="core-gift">The consensus builder's gift is the capacity to stay in genuine relationship with people who disagree — and to create the conditions in which those people can stay in relationship with each other long enough to discover what they share. This is not a soft skill. It is one of the hardest things a leader can do: remaining present with conflict without resolving it prematurely, without taking sides in ways that destroy trust, and without letting the discomfort of disagreement produce false agreement.</div>
+
+    <p>What changes across the three scenarios is the nature of the difference the consensus builder must bridge. In the AI scenario, the fracture is political and economic. In the longevity scenario, it is generational — and structurally asymmetric in ways that make the builder's neutrality more difficult to maintain. In the superstate era, it is civilizational — which means the builder must develop a form of cross-cultural literacy that goes far beyond facilitation technique.</p>
+
+    <div class="comparison-label">Cross-scenario comparison — The Consensus Builder</div>
+    <table class="comp-table">
+      <colgroup><col><col><col><col></colgroup>
+      <thead>
+        <tr>
+          <th class="th-row"></th>
+          <th class="th-ai">AI &amp; Mass Unemployment</th>
+          <th class="th-lon">The Long Century</th>
+          <th class="th-sup">The Superstate Era</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="td-row">Core theme</td>
+          <td class="td-ai"><div class="comp-cell-title">Connective tissue across fracture</div>Holding communities together across political and economic lines when displacement has destroyed shared ground</td>
+          <td class="td-lon"><div class="comp-cell-title">Bridging across generations</div>Making multi-generational institutions function across a 60-year experiential gap and a structurally asymmetric power distribution</td>
+          <td class="td-sup"><div class="comp-cell-title">Cross-civilizational translation</div>Enabling genuine agreement between parties who operate from fundamentally different assumptions about governance, rights, and authority</td>
+        </tr>
+        <tr>
+          <td class="td-row">Primary opportunity</td>
+          <td class="td-ai">In a fractured political environment, being the person who can hold ideologically opposed groups in productive relationship — and produce durable agreements rather than ceasefires</td>
+          <td class="td-lon">Making multi-generational institutions genuinely function — designing processes in which every cohort feels heard and agreements emerge that no single generation could have imposed</td>
+          <td class="td-sup">In rooms that no one else can enter, being the person genuinely trusted by both sides — not as a compromise candidate but as someone with no stake in the outcome</td>
+        </tr>
+        <tr>
+          <td class="td-row">Primary risk</td>
+          <td class="td-ai">Smoothing things over to preserve their own standing rather than serve the process — producing the appearance of consensus rather than its substance</td>
+          <td class="td-lon">Facilitating stasis rather than justice — being captured by the structural advantages of older participants and calling the absence of open conflict genuine agreement</td>
+          <td class="td-sup">Being instrumentalized — genuine cross-civilizational trust used to legitimize processes designed to serve one bloc's interests, lending credibility to theater rather than substance</td>
+        </tr>
+        <tr>
+          <td class="td-row">Distinctive capacity needed</td>
+          <td class="td-ai">Process integrity: structuring conversations so that the agreement produced is as durable as the process was honest — including when AI generates compelling arguments for every position</td>
+          <td class="td-lon">Representing absent futures: actively advocating within processes for stakeholders not in the room — particularly the young, and those who haven't been born yet</td>
+          <td class="td-sup">Deep civilizational literacy: genuine fluency in the political and philosophical traditions underpinning both blocs — not politeness about difference but real understanding of its roots</td>
+        </tr>
+        <tr>
+          <td class="td-row">Identity challenge</td>
+          <td class="td-ai">Learning the difference between being liked and being trusted — accepting that in a fractured environment, the latter often requires sacrificing the former</td>
+          <td class="td-lon">Learning that loyalty to people and loyalty to fairness are not always the same — and choosing the latter even when it means disappointing long-standing allies who benefit from the status quo</td>
+          <td class="td-sup">Learning to inhabit the in-between not as homelessness but as vocation — finding in the unaffiliated middle not a lack of belonging but a specific and valuable form of it</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>The through-line: what the comparison reveals</h3>
+    <p>What the cross-scenario comparison reveals about the consensus builder is that their deepest challenge is not technical — it is moral. In all three scenarios, they face the same test: whether they can maintain genuine integrity under pressure to produce the appearance of agreement rather than its substance. In the AI scenario that pressure comes from political urgency. In the longevity scenario it comes from the structural power of older parties. In the superstate era it comes from geopolitical actors who want their presence as legitimization. The consensus builder who cannot make this distinction will, in all three worlds, produce outcomes that look like success and function like failure.</p>
+
+    <div class="identity-block">
+      <div class="identity-block-label">Shared identity challenge across scenarios</div>
+      <p>The consensus builder's identity is organized around being trusted and keeping things together. In all three scenarios, the developmental task is the same: learning that the quality of the process matters more than whether it produces agreement, and that a consensus builder who prioritizes their own relational standing over the integrity of the process has ultimately failed the communities they were trying to serve.</p>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- ARCHETYPE 3: SUBJECT MATTER EXPERT -->
+  <div class="archetype a-coral">
+    <div class="archetype-header">
+      <div class="archetype-number">03</div>
+      <div><div class="archetype-name">The Subject Matter Expert</div></div>
+    </div>
+    <span class="archetype-tag tag-coral">Depth, judgment, and accountability</span>
+
+    <div class="core-gift">The subject matter expert's gift is depth — the kind of understanding that only comes from sustained, serious engagement with a field over a long period of time. This depth enables a specific form of leadership: not the vision that sees the whole horizon, and not the relational capacity that holds the room, but the grounded judgment that can say "here is what is actually true" in situations where that truth is contested, inconvenient, or invisible to those without the relevant knowledge.</div>
+
+    <p>The three scenarios place this gift under three very different kinds of pressure. In the AI scenario, the expert's knowledge is commoditized — what AI can do challenges the traditional basis of their authority. In the longevity scenario, their knowledge is concentrated — the risk is that depth becomes entrenchment, accumulated understanding becomes accumulated bias. In the superstate era, their knowledge is contested — the shared epistemic ground on which expertise rests has fractured along civilizational lines, and the claim to objectivity is itself geopolitically coded.</p>
+
+    <div class="comparison-label">Cross-scenario comparison — The Subject Matter Expert</div>
+    <table class="comp-table">
+      <colgroup><col><col><col><col></colgroup>
+      <thead>
+        <tr>
+          <th class="th-row"></th>
+          <th class="th-ai">AI &amp; Mass Unemployment</th>
+          <th class="th-lon">The Long Century</th>
+          <th class="th-sup">The Superstate Era</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="td-row">Core theme</td>
+          <td class="td-ai"><div class="comp-cell-title">Judgment, interpretation, accountability</div>When knowledge is commoditized, value shifts to knowing when AI is wrong — and being willing to be accountable for saying so</td>
+          <td class="td-lon"><div class="comp-cell-title">Wisdom, renewal, the long arc</div>When knowledge can be accumulated over 90 years, the risk is that depth becomes entrenchment and accumulated understanding becomes accumulated bias</td>
+          <td class="td-sup"><div class="comp-cell-title">Knowledge sovereignty and the fractured commons</div>When the epistemic ground itself is contested along civilizational lines, the claim to objectivity is a political act</td>
+        </tr>
+        <tr>
+          <td class="td-row">Primary opportunity</td>
+          <td class="td-ai">Being the trusted human interpreter — the one who can say what AI-generated analysis means, what it misses, and who is accountable for the conclusions drawn from it</td>
+          <td class="td-lon">Genuine depth accumulated over 80 years of serious practice — a form of understanding no shorter career can produce, brought to bear with intellectual humility and generosity</td>
+          <td class="td-sup">Rare cross-bloc credibility — being trusted in both epistemic orders, able to enter rooms that few others can, and to produce the shared factual ground on which cooperation depends</td>
+        </tr>
+        <tr>
+          <td class="td-row">Primary risk</td>
+          <td class="td-ai">Clinging to the old model of authority — whose value depends on others knowing less — in a world where AI knows more than anyone</td>
+          <td class="td-lon">Confusing depth with comprehensiveness — mistaking "I have seen this before" for "I understand what is happening now" — and becoming an obstacle rather than a resource</td>
+          <td class="td-sup">Claiming cross-bloc credibility without doing the genuine work of cross-civilizational intellectual engagement — laundering bloc-specific interests as objective knowledge</td>
+        </tr>
+        <tr>
+          <td class="td-row">Distinctive capacity needed</td>
+          <td class="td-ai">Epistemic authority under pressure: knowing when to trust AI outputs, when to override them, and being willing to be publicly accountable for that judgment</td>
+          <td class="td-lon">Distinguishing wisdom from calcification: continuously auditing one's own knowledge for assumptions formed in a different world — and being willing to be wrong in public</td>
+          <td class="td-sup">Translating expertise across epistemological difference: presenting findings in forms credible to parties who operate from different standards of evidence and authority</td>
+        </tr>
+        <tr>
+          <td class="td-row">Identity challenge</td>
+          <td class="td-ai">Grieving the loss of status-through-knowing and reconstructing a sense of purpose around judgment, stewardship, and accountability — as much a psychological task as an intellectual one</td>
+          <td class="td-lon">Resisting the temptation to make depth a form of dominance — finding ways to be generative rather than gatekeeping, measuring legacy by the quality of what one has shaped rather than the duration of one's authority</td>
+          <td class="td-sup">Building an expert identity that can hold epistemic complexity without either surrendering to relativism or retreating into a false universalism that ignores the tradition-specific character of one's own formation</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>The through-line: what the comparison reveals</h3>
+    <p>What the cross-scenario comparison reveals about the subject matter expert is that the threat to their gift shifts direction across the scenarios — from below (AI commoditizes knowledge), from within (longevity entrenches it), and from outside (the superstate era contests the ground on which it rests). But in all three cases, the underlying question is the same: what does it mean to hold authority responsibly when the basis of that authority is being challenged? The expert who answers this question by defending the old model of authority will fail in all three worlds. The one who answers it by genuinely interrogating what their depth is for — and who it serves — will find their gift more valuable, not less, in each of them.</p>
+
+    <div class="identity-block">
+      <div class="identity-block-label">Shared identity challenge across scenarios</div>
+      <p>Across all three scenarios, the expert's deepest developmental task is the same: learning that depth is a form of responsibility, not just a form of status. The expert who holds their knowledge as a possession — something that gives them authority over others — will be diminished by all three futures. The one who holds it as a stewardship — something to be used in service of others, transmitted to successors, and honestly assessed for its limits — will find it becomes more valuable as the world becomes more complex.</p>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- INTERDEPENDENCE -->
+  <div class="interdependence">
+    <div class="interdependence-title">The deeper insight: no archetype is sufficient alone</div>
+    <p>Across all three scenarios, the same pattern holds: the visionary generates the imaginative raw material, the consensus builder makes it politically survivable, and the expert makes it real and accountable. And in all three scenarios, each archetype poses a specific risk to the others: the visionary's impatience can blow up the builder's carefully constructed room; the builder's instinct for compromise can sand down the expert's honest assessment; the expert's attachment to rigor can dismiss the visionary's leap before it's been tested.</p>
+    <p>What the cross-scenario comparison adds to this picture is a sense of which risks are most acute in which worlds. The AI scenario most tests the relationship between the visionary and the consensus builder — the tension between urgency and process. The longevity scenario most tests the relationship between the consensus builder and the expert — the tension between keeping people together and telling the truth about structural unfairness. The superstate era most tests the relationship between the expert and the visionary — the tension between grounded knowledge and the imagination of entirely different orders.</p>
+    <p>The leaders most needed in 2050 — in any of these worlds — are those who have developed enough self-awareness to know which archetype they are, enough generosity to genuinely need the other two, and enough wisdom to know which of the three relationships needs the most attention in the specific situation they are facing.</p>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════
+       PART IV — THE DEVELOPMENTAL MODEL
+  ═══════════════════════════════════════════════ -->
+  <div class="part-divider">
+    <div class="part-divider-num">Part IV</div>
+    <div class="part-divider-title">The Developmental Model</div>
+    <div class="part-divider-sub">A full-journey architecture from late adolescence through early career</div>
+  </div>
+
+  <p>This is not a curriculum. It is a developmental architecture &mdash; an argument about the full sequence of experiences, relationships, and reflective practices that must be present across late adolescence and into early professional life if the capacities described in this framework are to become genuine and durable. It is also a provocation. It asks more of secondary education than most schools currently deliver. It demands that the gap between high school and university be treated as a designed developmental stage rather than an accident of timing. It expects universities to evolve beyond courses and credit hours. And it insists that the first years of working life are too important to be left to chance.</p>
+  <p>The model moves through six stages. Three modes of development &mdash; <strong>exposure and inquiry</strong>, <strong>application</strong>, and <strong>sensemaking</strong> &mdash; run through every stage, changing in scale and complexity as the student matures. Sensemaking is the integrating thread throughout: the practice of connecting experience to identity, of asking not just what was learned but who is being formed and whether that formation is intentional. Without it, the other two modes produce interesting people who have not been changed by what they have experienced.</p>
+
+  <div class="sensemaking-note">
+    <div class="sensemaking-note-title">What has to be true for this model to work</div>
+    <p>Every stage of this journey depends on institutions being willing to do things that most are not currently designed to do. High schools must create space for genuine moral and civic encounter, not just academic preparation. Gap programs must be structured around development, not experience collection. Universities must invest in mentorship as a core function, not a student services amenity. Early career organizations must treat the first years of employment as formative, not merely productive. None of this is impossible. All of it requires institutional will, intentional design, and the willingness to measure success in ways that go beyond the metrics currently used. The leaders 2050 requires will not be produced by the institutions 2025 has built. Something has to change.</p>
+  </div>
+
+  <!-- STAGE 1 -->
+  <div class="journey-stage">
+    <div class="stage-label">
+      <div class="stage-label-num">1</div>
+      <div class="stage-label-name">Late High School</div>
+    </div>
+    <div class="stage-body">
+      <div class="stage-title">The spark: first genuine encounter</div>
+      <p class="stage-desc">Most secondary education is organized around preparation &mdash; for tests, for college, for a future that is implicitly assumed rather than genuinely examined. What leaders in 2050 need from their late adolescent years is something different: a first genuine encounter with the world&rsquo;s complexity, with their own assumptions, and with questions worth spending a life on. This stage asks high schools to make room for formation alongside preparation &mdash; and to treat the development of moral, civic, and relational capacity as academic work, not extracurricular decoration.</p>
+      <div class="stage-grid">
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--teal);">Exposure &amp; Inquiry</div>
+          <ul>
+            <li>Humanities and social sciences taught around genuine questions of ethics, power, and human organization &mdash; sustained engagements with hard problems, not surveys of content</li>
+            <li>Structured, ongoing encounter with people and contexts outside the student&rsquo;s own community &mdash; not field trips but sustained relationships across difference</li>
+            <li>Introduction to complexity and systems thinking: how to hold interdependent problems without reducing them to single causes or single solutions</li>
+            <li>First encounter with the scenarios that will define their adult world: what AI displacement, longevity politics, and shifting geopolitics actually mean for a life being lived now</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--purple);">Application</div>
+          <ul>
+            <li>Civic and community projects with genuine stakes and genuine partners &mdash; not service hours as a graduation requirement but apprenticeship in civic life</li>
+            <li>Collaborative work across difference: school structures that require students to produce real things with people whose backgrounds, beliefs, and assumptions differ significantly from their own</li>
+            <li>Student governance and institutional participation that carries real weight &mdash; genuine involvement in decisions that affect the community, not advisory councils with no authority</li>
+            <li>Structured mentorship and shadowing with professionals and civic actors, chosen for developmental breadth rather than career relevance</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--coral);">Sensemaking</div>
+          <ul>
+            <li>Structured reflection on identity, values, and vocation &mdash; facilitated conversations about who you are, what you believe, and what kind of person you want to become</li>
+            <li>Sustained advisory relationships with adults who know the student well and are invested in their whole development &mdash; not college counselors but genuine mentors</li>
+            <li>Narrative practices: writing, conversation, and reflection that help students begin to construct a coherent story of their own life and the world they inhabit</li>
+            <li>Cultures that treat struggle as developmental data rather than inadequacy &mdash; honest engagement with failure as information about the self</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 2 -->
+  <div class="journey-stage">
+    <div class="stage-label">
+      <div class="stage-label-num">2</div>
+      <div class="stage-label-name">The Gap</div>
+    </div>
+    <div class="stage-body">
+      <div class="stage-title">Dislocation and the self beyond the familiar</div>
+      <p class="stage-desc">A gap between secondary and higher education — or between undergraduate years — is one of the most powerful developmental experiences available, and one of the least intentionally designed. Done well, it places a young person in a context that is genuinely unfamiliar: a different country, a different community, a different kind of work, a different social world. It removes the scaffolding of academic structure and credential accumulation and asks: who are you when you are not being evaluated? What do you care about when you have to decide for yourself? The gap is not a vacation or a resume line. It is a designed encounter with the self beyond the familiar, and it is most valuable when it is supported by structure, deepened by reflection, and explicitly connected to the larger developmental journey.</p>
+      <div class="stage-grid">
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--teal);">Exposure &amp; Inquiry</div>
+          <ul>
+            <li>Immersion in a social, cultural, or institutional context genuinely unlike the student&rsquo;s own &mdash; long enough for initial impressions to give way to real understanding, typically three to twelve months</li>
+            <li>Structured learning alongside the experience: facilitated reading, cohort dialogue, and guided inquiry that helps the student make sense of what they are encountering</li>
+            <li>Exposure to how the scenarios in this framework play out in specific places and communities &mdash; seeing AI displacement, longevity politics, or geopolitical realignment not as abstract trends but as lived realities</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--purple);">Application</div>
+          <ul>
+            <li>Genuine contribution to a real organization or community &mdash; not observation or documentation but doing actual work that matters to actual people, with honest feedback on whether it mattered</li>
+            <li>Service, civic, or professional placements chosen for developmental challenge rather than resume value: contexts that require the student to be genuinely useful rather than impressively present</li>
+            <li>Responsibility for real outcomes without institutional safety nets &mdash; the specific developmental experience of consequential autonomy that classroom settings cannot replicate</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--coral);">Sensemaking</div>
+          <ul>
+            <li>A dedicated mentor who stays in regular contact throughout the gap &mdash; not to manage the experience but to help the student process it, deepen it, and connect it to their developing sense of self and purpose</li>
+            <li>Sustained reflection practices: regular journaling, periodic written synthesis, and substantive conversations about what is being learned about the world and about the self</li>
+            <li>A deliberate re-entry process: a designed moment of synthesis before university that asks the student to carry forward the questions and commitments the gap has surfaced, rather than leaving them behind as academic life resumes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 3 -->
+  <div class="journey-stage">
+    <div class="stage-label">
+      <div class="stage-label-num">3</div>
+      <div class="stage-label-name">Early Under&shy;graduate</div>
+    </div>
+    <div class="stage-body">
+      <div class="stage-title">Ideas meet experience: conceptual foundation</div>
+      <p class="stage-desc">Students who have been cracked open by a gap experience, or who have had the depth of late-secondary formation this framework describes, arrive at university with something to bring to the ideas. The early undergraduate stage is where theory and experience begin to speak to each other &mdash; where the questions a student is already carrying encounter the intellectual traditions that have grappled with them. The risk at this stage is premature closure: universities that answer questions before students have been allowed to feel their full weight. The goal is genuine intellectual humility and the conceptual vocabulary that makes productive engagement with hard problems possible.</p>
+      <div class="stage-grid">
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--teal);">Exposure &amp; Inquiry</div>
+          <ul>
+            <li>Core courses in ethics, political philosophy, history, and human development that deliberately surface complexity and resist easy resolution</li>
+            <li>Disciplinary introduction taught in explicit relationship to the hardest questions of the moment &mdash; not as neutral technical training but as tools for engaging a genuinely uncertain world</li>
+            <li>Systematic introduction to futures thinking: holding multiple plausible futures simultaneously, reasoning about uncertainty, avoiding both false certainty and paralytic despair</li>
+            <li>Structured encounter with ways of thinking and living that challenge the student&rsquo;s formative assumptions &mdash; through people, texts, and experiences that cannot be easily assimilated into existing frameworks</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--purple);">Application</div>
+          <ul>
+            <li>Low-stakes but real community engagement: listening projects, local fieldwork, and collaborative initiatives that expose students to contexts they do not yet understand</li>
+            <li>First experiences of consequential collaboration: group projects with genuine stakes, genuine conflict, and accountability to people outside the classroom</li>
+            <li>Campus leadership roles chosen for developmental fit, supported by structured coaching with explicit attention to what is being learned about self and others</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--coral);">Sensemaking</div>
+          <ul>
+            <li>Mentoring relationships established in the first semester and sustained &mdash; not academic advising, but genuine developmental relationship with people invested in the student&rsquo;s formation as a whole person</li>
+            <li>Small-group peer dialogue facilitated by trained upperclassmen or staff around the questions of identity, values, and vocation that the gap and early curriculum have surfaced</li>
+            <li>Structured narrative practices connecting the student&rsquo;s prior experience &mdash; including the gap &mdash; to the ideas and encounters of the early university years</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 4 -->
+  <div class="journey-stage">
+    <div class="stage-label">
+      <div class="stage-label-num">4</div>
+      <div class="stage-label-name">Middle Under&shy;graduate</div>
+    </div>
+    <div class="stage-body">
+      <div class="stage-title">Depth and productive difficulty</div>
+      <p class="stage-desc">This is the stage where the archetype begins to emerge. Students now have enough foundation &mdash; conceptual, experiential, and relational &mdash; to engage with the world at real depth and with genuine stakes. The key design principle is productive difficulty: experiences challenging enough to generate genuine development, supported enough that the student can extract learning from the difficulty rather than merely surviving it. This stage requires universities to invest seriously in the quality of community partnerships, the sophistication of placement design, and the depth of mentorship &mdash; because the experiences themselves are only as formative as the infrastructure that holds them.</p>
+      <div class="stage-grid">
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--teal);">Exposure &amp; Inquiry</div>
+          <ul>
+            <li>Deep disciplinary study taught in explicit relationship to the larger questions of the framework &mdash; the scientist who also thinks ethically, the policymaker who also thinks historically</li>
+            <li>Genuine cross-disciplinary work: sustained engagement with another field deep enough that the student begins to feel how differently problems look from inside it</li>
+            <li>Immersive study away or extended field experiences long enough that initial disorientation gives way to real learning</li>
+            <li>Research partnerships with faculty on scenario-relevant questions: working at the edge of knowledge rather than its well-mapped center</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--purple);">Application</div>
+          <ul>
+            <li>Community-embedded projects with genuine deliverables and genuine partners &mdash; where the community&rsquo;s assessment of the student&rsquo;s contribution matters, not just the faculty&rsquo;s</li>
+            <li>Sustained leadership roles with real accountability: positions carrying consequences for real people, requiring judgment under pressure</li>
+            <li>Internships chosen for developmental challenge over prestige &mdash; organizations where early contributors get real problems, real feedback, and genuine room to fail and learn</li>
+            <li>Co-curricular programs requiring sustained work across difference: disciplines, backgrounds, political views, and life experiences that do not resolve easily</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--coral);">Sensemaking</div>
+          <ul>
+            <li>Structured reflection integrated into every experiential program &mdash; not as administrative requirement but as a designed element with time, skilled facilitation, and genuine stakes</li>
+            <li>Mid-point developmental conversations with mentors focused on what the student is learning about themselves: their instincts, their edges, their emerging sense of what they are for</li>
+            <li>Peer learning cohorts meeting regularly to process shared experiences, surface collective patterns, and practice honest mutual accountability</li>
+            <li>Values clarification: exercises that help students name what they actually believe, distinguish it from what they have been told to believe, and test it against experience</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 5 -->
+  <div class="journey-stage">
+    <div class="stage-label">
+      <div class="stage-label-num">5</div>
+      <div class="stage-label-name">Late Under&shy;graduate</div>
+    </div>
+    <div class="stage-body">
+      <div class="stage-title">Integration, accountability, and the threshold</div>
+      <p class="stage-desc">The final undergraduate stage asks students to synthesize across everything they have encountered and done &mdash; not just academically but as developing human beings. The capstone is the centerpiece: not a thesis in the conventional sense, but a project or role that requires genuine leadership, genuine accountability to people outside the university, and genuine synthesis across the disciplines and experiences of the full undergraduate journey. This stage also begins the deliberate transition to early career: building the relationships, the self-knowledge, and the vocational clarity that will help students choose formative work wisely rather than simply react to what is available and impressive.</p>
+      <div class="stage-grid">
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--teal);">Exposure &amp; Inquiry</div>
+          <ul>
+            <li>Advanced study with explicit attention to the limits, contested frontiers, and unresolved problems of the field &mdash; preparing students to work at the edge, not the established center</li>
+            <li>Seminar engagement with the hardest questions in the framework: sustained, serious wrestling with the problems of the scenarios &mdash; not to resolve them but to develop the capacity to hold them</li>
+            <li>Mentored reading in adjacent fields: the scientist who reads political philosophy, the policymaker who reads organizational psychology</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--purple);">Application</div>
+          <ul>
+            <li>Integrative capstone: a sustained, consequential project requiring genuine leadership, collaboration across difference, and accountability to real partners outside the university</li>
+            <li>Genuine institutional responsibility: roles carrying real consequences for real people, which cannot be abandoned when they become difficult</li>
+            <li>Extended fellowship or fieldwork chosen to stress-test the student&rsquo;s emerging sense of vocation against the demands of actual practice</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--coral);">Sensemaking</div>
+          <ul>
+            <li>Capstone reflection: a sustained process of genuinely integrating the undergraduate journey &mdash; a reckoning with what has changed, what has been learned about the self, and what remains unresolved</li>
+            <li>Vocational discernment: honest conversations about what the student is called to, what they are uniquely positioned to contribute, and what they need to develop next</li>
+            <li>Transition design: deliberate preparation for early career &mdash; frank conversations about developmental edges, strategies for choosing formative work, and building the relationships that will sustain development beyond the university</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 6 -->
+  <div class="journey-stage">
+    <div class="stage-label">
+      <div class="stage-label-num">6</div>
+      <div class="stage-label-name">Early Career</div>
+    </div>
+    <div class="stage-body">
+      <div class="stage-title">The proving ground: formative work as continued formation</div>
+      <p class="stage-desc">The first three to five years of professional life are among the most formative in a leader&rsquo;s development &mdash; and among the least intentionally designed. Most early career experiences are organized around the organization&rsquo;s needs, not the individual&rsquo;s development. The developmental architecture proposed here extends institutional investment into early career not through continued enrollment but through structured alumni programming, fellowship and service design, mentorship continuity, and deliberate partnership with the organizations where graduates work. The goal is that the first consequential roles a graduate inhabits are navigated with the same developmental intentionality as the journey that prepared them.</p>
+      <div class="stage-grid">
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--teal);">Exposure &amp; Inquiry</div>
+          <ul>
+            <li>Alumni learning communities sustaining genuine intellectual engagement: reading groups, structured dialogue, and inquiry organized around the scenarios in this framework, not around industry sectors</li>
+            <li>Deliberate cross-sector exposure: structured encounters with how the same problems look from inside government, civil society, the private sector, and community organizations</li>
+            <li>Graduate and professional study, where pursued, chosen for genuine intellectual ambition and developmental fit &mdash; not credential accumulation but deepening of understanding in service of a developing vocation</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--purple);">Application</div>
+          <ul>
+            <li>Fellowship programs and service years explicitly designed as developmental experiences: genuine responsibility, structured mentorship, and reflection built in from the start</li>
+            <li>Early roles chosen for learning potential: organizations where early-career contributors receive genuine problems, genuine feedback, and genuine room to be wrong and learn</li>
+            <li>Cross-sector rotations and secondments before specialization narrows the range of what seems possible</li>
+            <li>Civic engagement as genuine contributor: board service, community organizing, political participation &mdash; continued practice of the civic capacities developed across the earlier journey</li>
+          </ul>
+        </div>
+        <div class="stage-col">
+          <div class="stage-col-label" style="color: var(--coral);">Sensemaking</div>
+          <ul>
+            <li>Continuing developmental mentorship: sustained relationship with someone invested in the graduate&rsquo;s formation as a whole person &mdash; not career coaching but honest developmental dialogue with someone who will tell them what they need to hear</li>
+            <li>Peer cohort continuity: alumni networks organized around genuine mutual accountability and developmental conversation, not networking &mdash; groups that ask hard questions and hold each other to the standards developed during the university years</li>
+            <li>Structured annual reflection: a designed pause from early-career momentum to ask what kind of leader one is becoming, and whether that is still who one wants to be</li>
+            <li>Access to deeper support &mdash; therapeutic, spiritual, or otherwise &mdash; for the identity challenges early professional life reliably produces: the collision between ideals and institutions, the first serious encounters with failure and moral compromise</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="section-label">What each scenario demands of the model</div>
+  <h2>Scenario-specific demands on the developmental architecture</h2>
+  <p>The six-stage architecture holds across all three scenarios. What differs is the texture of each stage &mdash; which experiences matter most, which developmental challenges are most acute, and what the sensemaking thread must be strong enough to hold. The three columns below lay out these scenario-specific demands side by side, so the shared architecture and the divergent requirements can be read together.</p>
+
+  <div class="dev-scenario-grid">
+    <div class="dev-scenario-col dev-sc-ai">
+      <div class="dev-sc-label">AI Abundance &amp; Mass Unemployment</div>
+      <div class="dev-sc-title">The social contract as the live question</div>
+      <p>In late high school, students should encounter the question of what work is <em>for</em> &mdash; not as a seminar topic but as a live question with personal stakes. Many will arrive at university with ambitions organized around careers that may not exist in recognizable form by graduation. Cracking that assumption open before university, while the student still has the psychological and institutional space to be genuinely disoriented, is more valuable than doing it in a first-year lecture hall.</p>
+      <p>The gap for this scenario is most powerful when it places students inside communities navigating displacement &mdash; not studying them but working alongside them. The encounter with what the loss of work actually means for actual people &mdash; their time, their identity, their relationships &mdash; is formative in ways that no subsequent classroom engagement can replicate.</p>
+      <p>Middle undergraduate application must go beyond studying displacement to working within it. The capstone and early career experiences should orient toward the unresolved questions: How is abundance distributed? Who governs AI systems? What replaces work as the primary source of identity and dignity?</p>
+      <p>The sensemaking thread in this scenario carries particular weight at every stage. Mass unemployment doesn&rsquo;t just challenge career plans &mdash; it challenges the assumption that building a meaningful life and building a productive career are the same project. Students must develop the reflective capacity to hold that question honestly before they can help others navigate it.</p>
+    </div>
+    <div class="dev-scenario-col dev-sc-longevity">
+      <div class="dev-sc-label">The Long Century</div>
+      <div class="dev-sc-title">Time itself as the developmental challenge</div>
+      <p>Late high school in this scenario must introduce students to a relationship with time that their own experience has not yet made necessary. How do I think about a life of 100 years? What does it mean to be in early career for several decades? These questions are not abstract &mdash; in the world these students will inhabit, they will be the practical questions of governance and personal vocation. Beginning to hold them in adolescence, before the habits of a shorter life arc are fully formed, is the developmental advantage this stage can provide.</p>
+      <p>The gap for this scenario is most powerful when it is explicitly intergenerational: working alongside people who are 40 or 50 years further along their own life arc, in institutional contexts navigating longevity disruption. The encounter with what a 90-year career actually looks like &mdash; its phases, its reinventions, its accumulations and losses &mdash; is formative preparation for navigating one.</p>
+      <p>The capstone should require long-horizon thinking: designing something that must function not for the next five years but the next fifty. The sensemaking thread must be honest that identity and purpose are not settled questions at 21 &mdash; and in the long century, they will be reopened repeatedly. Building the reflective capacity for ongoing reinvention is itself a core competency.</p>
+    </div>
+    <div class="dev-scenario-col dev-sc-superstate">
+      <div class="dev-sc-label">The Superstate Era</div>
+      <div class="dev-sc-title">Civilizational fluency as the core demand</div>
+      <p>This scenario makes demands on every stage of the model that are qualitatively different from the other two. It requires not just exposure to other cultures but genuine fluency in political and intellectual traditions that operate from different foundational assumptions. Late high school must begin this work: not a survey of world cultures but deep enough engagement with non-Western political and philosophical thought that students begin to feel the limits of their own formation before those limits have fully hardened.</p>
+      <p>The gap for this scenario is non-negotiable: extended immersion in a context shaped by a different political tradition &mdash; ideally in the non-aligned world, where the two-bloc pressure is most visible and the space for independent thought most instructive. The student who arrives at university having spent six months working in West Africa, Southeast Asia, or Central Asia is not just more informed. They have had their frame cracked open in ways that classroom engagement alone cannot achieve.</p>
+      <p>Middle undergraduate application must include meaningful time in both blocs. The sensemaking thread must grapple honestly with the cost of living in the in-between. Preparing students for productive marginality requires helping them develop, across all six stages of this journey, an identity that can find genuine meaning within it.</p>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="section-label">Synthesis</div>
+  <h3>What the comparison reveals about preparation itself</h3>
+  <p>Reading the three scenario-specific demands side by side surfaces something important: the developmental model is more robust than any single scenario would suggest. The six stages work across all three worlds because they are calibrated to how human beings develop, not to the specific challenges of any particular future. A student who has traveled this full journey &mdash; genuinely formed in late adolescence, dislocated in the gap, challenged across the undergraduate years, and accompanied through early career with mentorship and ongoing reflection &mdash; is prepared for leadership in futures we cannot yet fully see.</p>
+  <p>What varies is not the architecture but the content that fills it: the questions that disrupt in high school, the community the gap places the student inside, the partners the capstone is accountable to, the weight the sensemaking thread must carry. An institution that builds the architecture with conviction and adapts its content to the specific futures its students will inhabit has created something genuinely future-proof.</p>
+  <p>The deeper implication is a challenge to institutions at every level. The leaders 2050 requires will not be produced by treating high school as preparation for college, college as preparation for a career, or early career as the beginning of professional advancement. They will be produced by a connected sequence of experiences &mdash; each stage building on the last, each designed with the whole journey in mind, each held together by the integrating thread of sustained, mentored sensemaking. That sequence does not currently exist in most places. Building it is the work this framework calls for.</p>
+
+  <div class="doc-footer">
+    <span>Leading in 2050 &mdash; Unified Leadership Development Framework</span>
+    <span>Three Scenarios: AI Abundance &middot; The Long Century &middot; The Superstate Era</span>
+  </div>
+
+</div>
+</body>
+</html>
